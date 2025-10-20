@@ -69,8 +69,8 @@ Wat neem je mee uit deze lezing voor je eigen werk of ontwikkeling?
 
 ---
 
-# 🌼 Overzicht van Bronnen (optioneel)
-> Dit kun je als losse wiki-pagina of apart Markdown-bestand bijhouden.
+# 🌼 Overzicht van Bronnen
+> yjfghkdkg
 
 | Thema | Bron | Type | Opmerking |
 |--------|------|------|-----------|
