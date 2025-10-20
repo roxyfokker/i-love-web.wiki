@@ -1,9 +1,3 @@
-# 📅 Dagelijks Logboek
-
-Hier verzamel ik mijn dagelijkse reflecties en leerpunten.  
-Klik op een dag om de volledige notities te openen.
-
----
 ## Sprint 1
 
 | Week 1 | Week 2 | Week 3 |
