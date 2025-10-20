@@ -1,1 +1,0 @@
-# 🌞 Dagelijkse Reflectie — [Datum: 2025-10-20]
