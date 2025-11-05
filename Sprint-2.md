@@ -1,13 +1,12 @@
-# 🌻 Sprint [nummer] – Samenvatting
+# 🌻 Sprint 2: The Client
 
 ## 📅 Periode
-*(Bijv. Sprint 3: 7 okt – 20 okt)*
+*22/09 t/m 10/10*
 
 ---
 
 ## 🗂️ Hoofdthema’s
-- 🎯 Thema / focus van deze sprint  
-- 🧭 Belangrijkste leerdoelen  
+🎯 In de tweede sprint, The Client, leer je hoe je een opdracht voor een klant kan aanpakken. De opdracht die je krijgt, kan een hele website zijn, of een onderdeel van een bestaande website. De focus van deze sprint ligt op het maken van een opdracht voor een opdrachtgever en het bespreken van het resultaat tijden de Sprint Review.
 
 ---
 
@@ -19,17 +18,31 @@
 ---
 
 ## ❤️ We Love Web – Lezing Notities
-**🎤 Lezing:** *Titel*  
-**👤 Spreker:** *Naam*  
-**📅 Datum:** *...*
+**🎤 Lezing:** *Don’t be boring, don’t be lazy*  
+**👤 Spreker:** *Martijn vanewenhuizen, frontend developer bij Funda en ex-student van FDND*  
+**📅 Datum:** *12/09*
+**🌐 Referentie:** [martijnvanewenhuizen.nl](martijnvanewenhuizen.nl) Martijn@fresk.digital
 
 > ✍️ **Kerninzichten**  
-> - Punt 1  
-> - Punt 2  
-> - Punt 3  
+_Sprint 0 / Basis bouwen_
+
+> Wat doe je in sprint 0 als er nog geen info is: Bouw een basis, Richt de structuur in, Verzamel veelgebruikte componenten
+
+> Bouwblokken: Kleuren, Buttons, Cards en Typografische stijl --- Alles wat je hergebruikt → bouwblok --- (Gebruik moderne kleuren (geen hexaantallen))
+
+> Een product maken dat echt aansluit bij de wensen van je opdrachtgever → dus bij de gebruiker
+
+> Slechte vraag aan opdrachtgever: “Wil je een video of een image op je homepage?” → beter: achterhalen waarom en wat de gebruiker nodig heeft
+
+> Understanding fase (doen we bij fdnd niet)
+>* Fundamentals: Business context, Human context, Technical context. 
+>* Begrijpen van het product: Understand product, Shape product, Define scope
+>* Technisch landschap: Data interaction mapping, Service blueprint.
+>* Onderzoek: Hoe wordt de website gebruikt, Welke flow is fout of werkt niet, Op live-omgeving kijken
+
+Komende week ga ik zelf een :root op bouwen met bouwblokken voor mijn website 
 
 **💭 Reflectie:**  
-Wat neem je mee uit deze lezing voor je eigen werk of ontwikkeling?
 
 ---
 
@@ -38,9 +51,8 @@ Wat neem je mee uit deze lezing voor je eigen werk of ontwikkeling?
 
 | Thema | Bron | Type | Opmerking |
 |:------|:-----|:-----|:-----------|
-| Accessibility | [A11Y Project](https://www.a11yproject.com/) | Website | Handige checklists |
-| CSS | [Josh Comeau – CSS for Devs](https://www.joshwcomeau.com/css/) | Blog | Toegankelijke uitleg |
-| UX | ... | ... | ... |
+| | | |
+| | | |
 
 ---
 
@@ -48,9 +60,8 @@ Wat neem je mee uit deze lezing voor je eigen werk of ontwikkeling?
 
 | Type | Repo | Beschrijving |
 |:-----|:-----|:--------------|
-| **Leertaak 1** | [📁 Leertaak-1-Repo](https://github.com/gebruikersnaam/leertaak-1) | Beschrijving van de taak en doel |
-| **Leertaak 2** | [📁 Leertaak-2-Repo](https://github.com/gebruikersnaam/leertaak-2) | ... |
-| **Deeltaak** | [📁 Deeltaak-Repo](https://github.com/gebruikersnaam/deeltaak) | ... |
+| **Leertaak** | [📁the client website](https://github.com/Rox-Codelabs/the-client-website) |
+| **Deeltaak** | [📁Layout in css](https://github.com/Rox-Codelabs/layout-in-css) |
 
 ---
 
