@@ -67,7 +67,7 @@ Met nadruk op dat laatste: soms mag het gewoon leuk zijn.
 > Durf conventies los te laten: gebruik technologie om te verrassen en verbinden.
 
 **💭 Reflectie:**  
-Wat neem je mee uit deze lezing voor je eigen werk of ontwikkeling?
+Een écht inclusief ontwerpen betekent dat je voor mensen ontwerpt, niet voor regels, en dat creatieviteit, aandacht en nonsens het web menselijker en toegankelijker maken.
 
 ---
 
