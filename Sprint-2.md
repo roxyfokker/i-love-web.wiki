@@ -34,6 +34,8 @@ _Sprint 0 / Basis bouwen_
 
 > Slechte vraag aan opdrachtgever: “Wil je een video of een image op je homepage?” → beter: achterhalen waarom en wat de gebruiker nodig heeft
 
+> Blijf nieuwe dingen proberen blijf je ontwikkelen in bijvoorbeeld je I love web 
+
 > Understanding fase (doen we bij fdnd niet)
 >* Fundamentals: Business context, Human context, Technical context. 
 >* Begrijpen van het product: Understand product, Shape product, Define scope
