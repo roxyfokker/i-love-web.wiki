@@ -20,7 +20,7 @@
 ## ❤️ We Love Web – Lezing Notities
 **🎤 Lezing:** *Don’t be boring, don’t be lazy*  
 **👤 Spreker:** *Martijn vanewenhuizen, frontend developer bij Funda en ex-student van FDND*  
-**📅 Datum:** *12/09*
+**📅 Datum:** *03/10*
 **🌐 Referentie:** [martijnvanewenhuizen.nl](martijnvanewenhuizen.nl) Martijn@fresk.digital
 
 > ✍️ **Kerninzichten**  
