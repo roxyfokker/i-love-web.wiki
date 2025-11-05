@@ -36,7 +36,6 @@ De opleiding FDND bestaat uit een tribe met daarin een aantal squads, in een squ
 ---
 
 ## 📚 Overzicht van Bronnen
-> *(Je kunt deze tabel ook in een aparte wiki-pagina “Bronnen.md” zetten en hier naartoe linken.)*
 
 | Thema | Bron | Type | Opmerking |
 |:------|:-----|:-----|:-----------|
@@ -48,8 +47,6 @@ De opleiding FDND bestaat uit een tribe met daarin een aantal squads, in een squ
 |:-----|:-----|
 | **Leertaak 1** | [📁 Profile Card ](https://github.com/Rox-Codelabs/your-tribe-profile-card) |
 | **Leertaak 2** | [📁 Sqaud Page ](https://github.com/gijscreator/your-tribe-squad-page) |
-
-
 
 ---
 
