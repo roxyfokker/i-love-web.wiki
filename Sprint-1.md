@@ -40,10 +40,6 @@ De opleiding FDND bestaat uit een tribe met daarin een aantal squads, in een squ
 
 | Thema | Bron | Type | Opmerking |
 |:------|:-----|:-----|:-----------|
-| Accessibility | [A11Y Project](https://www.a11yproject.com/) | Website | Handige checklists |
-| CSS | [Josh Comeau – CSS for Devs](https://www.joshwcomeau.com/css/) | Blog | Toegankelijke uitleg |
-| UX | ... | ... | ... |
-
 ---
 
 ## 🧩 Koppelingen naar Leertaak- en Deeltaak-repositories
