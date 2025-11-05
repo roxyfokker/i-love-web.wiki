@@ -45,6 +45,7 @@ _Sprint 0 / Basis bouwen_
 Komende week ga ik zelf een :root op bouwen met bouwblokken voor mijn website 
 
 **💭 Reflectie:**  
+Sprint 0: in het begin kan het even duren voordat alle content beschikbaar is, maar je kunt dan al beginnen met bouwen, bijvoorbeeld door de :root op te zetten met bouwstenen die je door de hele website heen gaat gebruiken.
 
 ---
 
