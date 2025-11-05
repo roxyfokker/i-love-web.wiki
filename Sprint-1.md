@@ -24,14 +24,21 @@ De opleiding FDND bestaat uit een tribe met daarin een aantal squads, in een squ
 **🌐 Referentie:** [Portfolio](https://github.com/Tolga1999)
 
 > ✍️ **Kerninzichten**  
+
 > Bewaar en documenteer je werk goed — projecten van je opleiding kunnen later waardevol zijn voor je portfolio of sollicitaties.
+
 > Toegankelijkheid is belangrijk — duurzame, toegankelijke code heeft impact op echte mensen, ook als je het niet direct ziet.
+
 > Detailgericht werken loont — kleine verbeteringen maken het verschil in de gebruikservaring en kwaliteit van je werk.
+
 > Stages kunnen leiden tot werk — houd contact met bedrijven waar je stage loopt.
+
 > Ook bij funda werken ze met Scrum/Agile 
 
 
+
 **💭 Reflectie:**  
+Indruk gekregen van hoe het werkveld eruitziet en de overeenkomsten met de opzet van de opleiding.
 
 ---
 
