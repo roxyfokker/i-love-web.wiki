@@ -1,13 +1,12 @@
-# 🌻 Sprint [nummer] – Samenvatting
+# 🌻 Sprint 1: Your Tribe
 
 ## 📅 Periode
-*(Bijv. Sprint 3: 7 okt – 20 okt)*
+*01/09 t/m 19/09*
 
 ---
 
 ## 🗂️ Hoofdthema’s
-- 🎯 Thema / focus van deze sprint  
-- 🧭 Belangrijkste leerdoelen  
+De opleiding FDND bestaat uit een tribe met daarin een aantal squads, in een squad zitten studenten en docenten. Het eerste semester begint met de sprint Your Tribe, in deze sprint maak je kennis met je studiegenoten en de opleiding. Je leert je eigen online profielpagina maken en gaat met je Squad een gezamenlijke website maken. De focus in deze sprint ligt op kennismaken, samenwerken en hoe je interface en vormgevingsprincipes kan toepassen voor een responsive design..
 
 ---
 
@@ -19,17 +18,20 @@
 ---
 
 ## ❤️ We Love Web – Lezing Notities
-**🎤 Lezing:** *Titel*  
-**👤 Spreker:** *Naam*  
-**📅 Datum:** *...*
+**🎤 Lezing:** *Funda*  
+**👤 Spreker:** *Tolga Doganer*  
+**📅 Datum:** *12/09*
+**🌐 Referentie:** [Portfolio](https://github.com/Tolga1999)
 
 > ✍️ **Kerninzichten**  
-> - Punt 1  
-> - Punt 2  
-> - Punt 3  
+> Bewaar en documenteer je werk goed — projecten van je opleiding kunnen later waardevol zijn voor je portfolio of sollicitaties.
+> Toegankelijkheid is belangrijk — duurzame, toegankelijke code heeft impact op echte mensen, ook als je het niet direct ziet.
+> Detailgericht werken loont — kleine verbeteringen maken het verschil in de gebruikservaring en kwaliteit van je werk.
+> Stages kunnen leiden tot werk — houd contact met bedrijven waar je stage loopt.
+> Ook bij funda werken ze met Scrum/Agile 
+
 
 **💭 Reflectie:**  
-Wat neem je mee uit deze lezing voor je eigen werk of ontwikkeling?
 
 ---
 
@@ -46,11 +48,12 @@ Wat neem je mee uit deze lezing voor je eigen werk of ontwikkeling?
 
 ## 🧩 Koppelingen naar Leertaak- en Deeltaak-repositories
 
-| Type | Repo | Beschrijving |
-|:-----|:-----|:--------------|
-| **Leertaak 1** | [📁 Leertaak-1-Repo](https://github.com/gebruikersnaam/leertaak-1) | Beschrijving van de taak en doel |
-| **Leertaak 2** | [📁 Leertaak-2-Repo](https://github.com/gebruikersnaam/leertaak-2) | ... |
-| **Deeltaak** | [📁 Deeltaak-Repo](https://github.com/gebruikersnaam/deeltaak) | ... |
+| Type | Repo |
+|:-----|:-----|
+| **Leertaak 1** | [📁 Profile Card ](https://github.com/Rox-Codelabs/your-tribe-profile-card) |
+| **Leertaak 2** | [📁 Sqaud Page ](https://github.com/gijscreator/your-tribe-squad-page) |
+
+
 
 ---
 
