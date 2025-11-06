@@ -215,5 +215,41 @@ Waarde | Naam
 * oblique (minder schuine variant dan italic)
 
 ---
+
+## 🪞 Reflectie
+
+Deze sprint vond ik spannend omdat ik voor het eerst voor een opdrachtgever werkte. Ik had het gevoel nog niet genoeg te kunnen om een echt product neer te zetten, maar uiteindelijk viel dat mee. Het was fijn om te merken dat ik het helemaal niet zo slecht deed en dat iedereen in mijn groep nog zoekende was op dat gebied.
+
+Ik was trots op het ontwerp dat ik voor de opdrachtgever heb gemaakt, al bleek dat de opdracht tussentijds veranderd was, waardoor het niet helemaal aansloot. Dat is iets wat ik volgende sprint wil repareren.
+
+Het was fijn dat ik een nette debriefing had geschreven en dat ik niet bleef hangen in het feit dat mijn groep niet meewerkte; ik deed het gewoon zelf, wat veel frustratie scheelde. Ook vond ik het interessant om te zien hoe onze opdrachtgever werkt in een broedplaats; dat lijkt me een inspirerende manier van werken. Ik merk dat ik het fijn vind om dinsdag en donderdag thuis te werken, zodat ik zelf mijn balans kan vinden en zelfstandig aan projecten kan werken. Het is motiverend om te zien hoe een opdrachtgever met passie aan een project werkt; dat maakt het nog leuker om er zelf mee bezig te zijn.
+
+Wat ik lastig vond, is dat ontwerpen nog steeds moeilijk voor me is, maar ik wil het graag leren. Het was soms ook moeilijk om te zien hoe weinig sommige groepsgenoten de gesprekken met de opdrachtgever begrepen. De tussentijdse wijziging van de opdracht zorgde dat mijn ontwerp niet helemaal aansloot, maar daar kan ik volgende sprint aan werken.
+
+De lezing van Martijn was waardevol: je hoeft niet te wachten op content of contact met de opdrachtgever, je kunt alvast met bouwblokken beginnen. Mijn HTML die ik heb opgezet vond ik erg goed, al is er nog ruimte voor verbetering. Bij CSS nesting gaat het goed, maar ik moet nog veel leren, zoals hoe diep te nesten en waar mediaqueries te plaatsen.
+
+🌿 Wat goed ging
+
+* Nette debriefing geschreven en zelfstandig gewerkt, ondanks dat de groep niet meewerkte.
+* Trots op het ontwerp dat ik voor de opdrachtgever heb gemaakt.
+* Interessant om te zien hoe de opdrachtgever werkt in een broedplaats.
+* Zelf balans gevonden door thuis te werken op dinsdag en donderdag.
+* Gemotiveerd door te zien hoe een opdrachtgever met passie aan een project werkt.
+
+⚡ Wat lastig was
+
+* Ontwerpen blijft moeilijk, maar wil ik leren.
+* Sommige groepsgenoten begrepen de gesprekken met de opdrachtgever minder goed.
+* Tussentijdse wijzigingen van de opdracht maakten dat mijn ontwerp niet helemaal aansloot.
+* CSS nesting en structuur van mediaqueries moet ik beter leren organiseren.
+
+✅ Doelen voor volgende sprint
+
+* De opdracht beter laten aansluiten bij de wensen van de opdrachtgever.
+* CSS beter organiseren, zodat het overzichtelijk blijft.
+* Meer oefenen met ontwerpen en zelfstandig bouwblokken opzetten.
+* Zelf balans blijven vinden tussen opdrachten van de opdrachtgever en eigen projecten.
+
+---
 ⬅️ [Terug naar Dagelijks Logboek](Dagelijks-Logboek)  
 ⬆️ [Naar Wiki Home](Home)
