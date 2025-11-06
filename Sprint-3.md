@@ -59,12 +59,19 @@ Hij draait ze soms bewust om, als creatieve tegenhanger:
 Met nadruk op dat laatste: soms mag het gewoon leuk zijn.
 
 > ✍️ **Kerninzichten**  
+
 > Toegankelijkheid gaat niet over regels, maar over echte gebruikservaring.
+
 > Creativiteit en speelsheid kunnen toegankelijkheid juist versterken.
+
 > Ontwerp voor mensen, niet voor regels.
+
 > Handwerk en aandacht (zoals handgeschreven alt-teksten) maken een groot verschil.
+
 > Originaliteit en een beetje nonsens houden het web menselijk.
+
 > Durf conventies los te laten: gebruik technologie om te verrassen en verbinden.
+
 
 **💭 Reflectie:**  
 Een écht inclusief ontwerpen betekent dat je voor mensen ontwerpt, niet voor regels, en dat creatieviteit, aandacht en nonsens het web menselijker en toegankelijker maken.
