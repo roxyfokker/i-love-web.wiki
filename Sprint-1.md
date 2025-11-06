@@ -11,10 +11,12 @@ De opleiding FDND bestaat uit een tribe met daarin een aantal squads, in een squ
 ---
 
 ## 🔍 Samenvatting van voortgang
-- ✨ Wat heb ik geleerd?  
-- 📦 Welke deliverables zijn afgerond?  
-- 🧰 Welke bronnen of tools waren het nuttigst?  
-
+- HTML-structuur: semantiek, content-elementen, video/afbeeldingen, buttons.
+- CSS-vaardigheden: grids, flex, overlays, transitions, hover, blur, SVG en shapes.
+- Project workflow en GitHub
+- Media queries 
+- Kleuren en fonts 
+= Samenwerking 
 ---
 
 ## ❤️ We Love Web – Lezing Notities
@@ -140,6 +142,40 @@ Gebruikte bronnen maar niet bewaren
 |:-----|:-----|
 | **Leertaak 1** | [📁 Profile Card ](https://github.com/Rox-Codelabs/your-tribe-profile-card) |
 | **Leertaak 2** | [📁 Sqaud Page ](https://github.com/gijscreator/your-tribe-squad-page) |
+
+---
+
+## Notities heeft niemand behalve ik wat aan 
+
+2. HTML/CSS/JS Details
+**HTML structuur**
+
+* `<figure>` + <figcaption> voor media met bijschrift
+* `<article>` voor zelfstandig publiceerbare content
+* `<section>` voor thematische groepering binnen document
+
+**CSS Positionering**
+
+* relative: element volgens normale flow, offset verandert alleen zichzelf
+* absolute: element uit normale flow, positie t.o.v. dichtstbijzijnde relative ancestor of container
+
+**Mugshots:**
+
+* Aspect ratio 1:1
+* Border-radius
+* Hover effect: foto en tekst overlay
+* Vignet effect (schaduw rond lamp)
+* _Afbeeldingen hover: figcaption zichtbaar maken
+
+**Basis regels volgorde CSS**
+
+* Container → item → states → modifiers → helpers
+* Layout eerst, dan elementen, dan hover/focus states, varianten, utilities
+* Plaats verwante dingen bij elkaar
+* Consistente volgorde: position → display → box-model → text → visual styles → transitions
+
+* pointer-events: bepaalt hoe muis reageert op hover, interactie mogelijk maken of blokkeren
+
 
 ---
 
