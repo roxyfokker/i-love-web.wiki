@@ -11,9 +11,13 @@
 ---
 
 ## 🔍 Samenvatting van voortgang
-- ✨ Wat heb ik geleerd?  
-- 📦 Welke deliverables zijn afgerond?  
-- 🧰 Welke bronnen of tools waren het nuttigst?  
+- Formulieren & Semantiek
+- Refactoren html en css
+- Leren hoe contact met een client verloopt: briefing, debriefing en samenwerking.
+- Layout & Styling (CSS Grid, Flexbox, Positioning, fit-content(), box-shadow, Box alignment, float, vertical-align)
+- CSS Nesting
+- Breakpoints en responsive design
+- mobile first
 
 ---
 
@@ -133,6 +137,83 @@ bronnen die ik heb gebruikt maar niet bewaren
 | **Deeltaak** | [📁Layout in css](https://github.com/Rox-Codelabs/layout-in-css) |
 
 ---
+## Notities
 
+_Geleerd_
+* Projectintroductie: “Design for recognition”
+* Hoe het contact met een client eruitziet
+* Hoe je een debriefing schrijft
+* CSS-layouts oefenen
+
+_Wil leren_
+* Filter maken --> gaat niet lukken zonder javascript
+* Een coherente visuele stijl ontwerpen
+* Goed contact onderhouden met een client
+
+_Vragen_
+* Krijgen we nog assets aangeleverd?
+* Kunnen we die van de bestaande website plukken?
+* Is dit alle informatie die we krijgen? (er zouden minimaal 10 dingen aanwezig zijn)
+* Komt er een contactpagina met foto’s van mensen?
+* Kunnen we assets (logo’s, partnerlogo’s) aangeleverd krijgen?
+* Moet er alleen een overzichtspagina komen van ideeën/experimenten, of ook een overzicht van case studies?
+* Wordt het onderdeel van een grotere site of een zelfstandige site?
+* Zo ja: moeten we zelf contactformulier of inschrijfpagina maken?Of linken we naar bestaande site?
+* Wordt het een volledig nieuwe site of onderdeel van de bestaande website?
+
+_Ontwerpideeën_
+* Footer met partners: Zwart-wit logo’s Hover → iets groter + in kleur
+* header: Zijwaartse beweging bij hover
+
+**tip:**
+URL bevat github.com → repository/fork
+URL bevat github.io → live site via GitHub Pages
+
+**<fieldset> & <legend>**
+
+Elke logische sectie in een eigen <fieldset>
+Elke <fieldset> heeft één <legend>
+<legend> = titel van groep
+Gebruik name-attributen goed (voor radio buttons, etc.)
+Geen meerdere legends in één fieldset
+
+_Input structuur_
+1️⃣ Input binnen <label> → eenvoudig, geen id nodig
+2️⃣ Input buiten <label> → gebruik for + id
+
+**Typografie**
+
+* Minimale tekstgrootte: 16px
+* Regelafstand: 1.4 (140%)
+* Optimale regel-lengte: 10–12 woorden
+
+**Tips**
+* Multi-cursor editing leren gebruiken
+* CSS-nesting (ook bij media queries)
+* Spatie vóór selector gebruiken bij nesting
+* Standard commit comments maken (bijv. Refactor HTML & CSS)
+* HTML ademruimte geven
+* CSS volgorde = HTML volgorde
+* Media queries nestelen bij de component zelf
+* Eigen labels maken voor issues (bijv. DoD, refactor, review)
+* DoD Portflow bijwerken
+
+Font Weights
+Waarde | Naam
+-- | --
+400 | Normal
+500 | Medium
+600 | Semi-bold
+700 | Bold
+800 | Extra-bold
+900 | Black
+
+**Font Styles**
+
+* normal
+* italic
+* oblique (minder schuine variant dan italic)
+
+---
 ⬅️ [Terug naar Dagelijks Logboek](Dagelijks-Logboek)  
 ⬆️ [Naar Wiki Home](Home)
