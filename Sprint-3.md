@@ -72,10 +72,39 @@ Een écht inclusief ontwerpen betekent dat je voor mensen ontwerpt, niet voor re
 ---
 
 ## 📚 Overzicht van Bronnen
-> *(Je kunt deze tabel ook in een aparte wiki-pagina “Bronnen.md” zetten en hier naartoe linken.)*
+| Link | Categorie | Opmerking |
+|------|-----------|-----------|
+| [Polypane](https://polypane.app/) | polypane | later bekijken, handige link |
+| [Deque University - Button name](https://dequeuniversity.com/rules/axe/4.7/button-name) | css button text | later bekijken |
+| [Blobmaker](https://www.blobmaker.app/) | blob maker | handige link |
+| [Vasilis.nl](https://vasilis.nl/) | inspiratie | later bekijken |
+| [Deque University - NVDA keyboard shortcuts](https://dequeuniversity.com/screenreaders/nvda-keyboard-shortcuts) | nvda keyboard shortcuts | handige link |
+| [CSSDay 2025 recordings](https://cssday.nl/2025-recordings.html) | event | later bekijken |
+| [Border-none.net 2023](https://border-none.net/2023/) | event | later bekijken |
+| [Markdown Guide - Cheat Sheet](https://www.markdownguide.org/cheat-sheet/) | markdown syntax cheat sheet | handige link |
+| [EverythingWeb.org](https://everythingweb.org/) | minor | later bekijken |
+| [Tonsky - Syntax highlighting](https://tonsky.me/blog/syntax-highlighting/) | fun read | later bekijken |
+| [LoveNonsense - One life, one change](https://lovenonsense.com/2025/one-life-one-change/) | inspiratie | later bekijken |
+| [Flukeout](https://flukeout.github.io/) | css selectors | spelletje |
+| [CSSGradient.io](https://cssgradient.io/) | css gradient generator | handige link |
 
-| Thema | Bron | Type | Opmerking |
-|:------|:-----|:-----|:-----------|
+
+bronnen die ik heb gebruikt maar niet bewaren 
+| Link | Categorie | Opmerking |
+|------|-----------|-----------|
+| [Polypane](https://polypane.app/) | polypane | later bekijken, handige link |
+| [Deque University - Button name](https://dequeuniversity.com/rules/axe/4.7/button-name) | css button text | later bekijken |
+| [Blobmaker](https://www.blobmaker.app/) | blob maker | handige link |
+| [Vasilis.nl](https://vasilis.nl/) | inspiratie | later bekijken |
+| [Deque University - NVDA keyboard shortcuts](https://dequeuniversity.com/screenreaders/nvda-keyboard-shortcuts) | nvda keyboard shortcuts | handige link |
+| [CSSDay 2025 recordings](https://cssday.nl/2025-recordings.html) | event | later bekijken |
+| [Border-none.net 2023](https://border-none.net/2023/) | event | later bekijken |
+| [Markdown Guide - Cheat Sheet](https://www.markdownguide.org/cheat-sheet/) | markdown syntax cheat sheet | handige link |
+| [EverythingWeb.org](https://everythingweb.org/) | minor | later bekijken |
+| [Tonsky - Syntax highlighting](https://tonsky.me/blog/syntax-highlighting/) | fun read | later bekijken |
+| [LoveNonsense - One life, one change](https://lovenonsense.com/2025/one-life-one-change/) | inspiratie | later bekijken |
+| [Flukeout](https://flukeout.github.io/) | css selectors | spelletje |
+| [CSSGradient.io](https://cssgradient.io/) | css gradient generator | handige link |
 
 ---
 
