@@ -145,9 +145,9 @@ Gebruikte bronnen maar niet bewaren
 
 ---
 
-## Notities heeft niemand behalve ik wat aan 
+## Notities 
 
-2. HTML/CSS/JS Details
+HTML/CSS/JS Details
 **HTML structuur**
 
 * `<figure>` + <figcaption> voor media met bijschrift
@@ -176,6 +176,38 @@ Gebruikte bronnen maar niet bewaren
 
 * pointer-events: bepaalt hoe muis reageert op hover, interactie mogelijk maken of blokkeren
 
+---
+## 🪞 Reflectie 
+Deze sprint ging voor mijn gevoel heel snel. Er waren veel nieuwe dingen en het was even aanpoten om bij te blijven, maar eenmaal gewend was het eigenlijk goed te doen. Het voelde als een kennismaking met zowel de mensen, GitHub, de code editor, als de hele manier van werken binnen de opleiding met sprints.
+
+Het visitekaartje maken vond ik erg leuk, maar ik had wat te ambitieuze plannen waardoor het in een week nog lang niet af was. Dit bleek uiteindelijk niet zo erg te zijn. Het tweede deel van de sprint was de squad page. Dit was een leuke opdracht en het was fijn om met Gijs te werken, die ook ambitieuze plannen had maar iets meer kennis, waardoor we het echt waar konden maken. De mugshot met hover ben ik erg blij mee. Volgende keer zou ik nog verbeteren dat de achtergrondlijnen ook aan de hover vastzitten; nu gebruikte ik een nieuwe afbeelding waarin ik de achtergrond had verwerkt.
+
+Wat frustrerend was, is dat Semih afspraken niet nakwam. De eerste keer kreeg hij het voordeel van de twijfel en hebben we duidelijke afspraken gemaakt, maar ook toen werden die niet nagekomen. Het meest vervelend vond ik dat hij glashelder loog. Het was een goede keuze om een harde lijn te trekken en daarna zonder hem verder te gaan. Daardoor konden wij onze energie volledig op de opdrachten richten, in plaats van te wachten op onderdelen die niet kwamen.
+
+We hebben al een klein beetje gewerkt met media queries, maar alles wat we deze sprint hebben gedaan voelt vooral als een voorproefje van wat er nog gaat komen. Het samenwerken ging goed en er was veel contact, maar volgende sprint wil ik een betere manier vinden om dit vast te leggen.
+
+
+🌿 Wat goed ging
+
+* Kennismaking met GitHub, code editor en de manier van werken binnen de opleiding.
+* Visitekaartje maken en squad page waren leuke opdrachten.
+* Samenwerken met Gijs verliep goed en we konden onze plannen realiseren.
+* Mugshot met hover is gelukt en geeft een mooi resultaat.
+* Hardere lijn getrokken bij groepslid dat afspraken niet nakwam, waardoor de energie bij de opdrachten bleef.
+
+⚡ Wat lastig was
+
+* Te ambitieuze plannen voor het visitekaartje; niet alles was af in één week.
+* Afspraken niet nagekomen door een groepslid, wat frustratie opleverde.
+* Sommige stappen in de opdracht door elkaar gehaald door niet volledig begrijpend te lezen in de klas.
+* Eerste ervaring met media queries, nog veel te leren.
+* Vastleggen van samenwerken en communicatie kan beter.
+
+✅ Doelen voor volgende sprint
+
+* Betere manier vinden om samenwerking en afspraken vast te leggen.
+* Haalbare doelen stellen voor opdrachten.
+* Vooraf workshops doorlezen om opdrachten beter te begrijpen.
 
 ---
 
