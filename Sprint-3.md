@@ -13,7 +13,6 @@ De sprint All human gaat over de mensen waarvoor we websites maken. Hoe kan je e
 ## 🔍 Samenvatting van voortgang
 - Toegankelijkheid leren testen en verbeteren (WCAG + Lighthouse)
 - Feedback van opdrachtgever verwerken
-- :root-variabelen
 - Hi-fi redesign
 - CSS-only hamburger menu
 - Leren documenteren in Wiki + README
@@ -124,6 +123,32 @@ bronnen die ik heb gebruikt maar niet bewaren
 |:-----|:-----|:--------------|
 | **Leertaak 1** | [📁 Accessible Website ](https://github.com/Rox-Codelabs/all-human-accessible-website) |
 | **Deeltaak** | [📁 WCAG Audit](https://github.com/Rox-Codelabs/wcag-audit) |
+
+---
+##🪞 Reflectie
+Ik heb de feedback van de opdrachtgever verwerkt en veel leuke dingen geleerd, zoals over CSS hamburger toegankelijkheid.
+De lezing van Vassilis vond ik ontzettend leuk en interessant.
+Wat ik deze sprint lastig vond, was dat ik het design van de website opnieuw moest maken in een stijl die ik persoonlijk niet mooi vind — daardoor had ik moeite om er gemotiveerd aan te werken.
+
+Volgende sprint wil ik beter gebruik gaan maken van een template voor mijn issues, zodat ik mijn werk duidelijker kan documenteren en overzichtelijk kan bijhouden.
+Ik wil ook mijn learning journal consequenter bijhouden — minimaal twee zinnen per dag, of anders wekelijks een overzicht van bronnen, reflecties en notities.
+Daarnaast wil ik meer CSS-challenges gaan doen, zoals de 100 CSS Challenges die Joost liet zien, om mijn skills verder te verbeteren.
+Tot slot wil ik een betere balans vinden tussen de opdracht van de opdrachtgever en mijn eigen projecten en uitdagingen voor school.
+
+🌿 Wat goed ging
+* Feedback van de opdrachtgever verwerkt.
+* Nieuwe dingen geleerd, zoals CSS hamburger toegankelijkheid.
+* De lezing van Vassilis was inspirerend en interessant.
+
+⚡ Wat lastig was
+* Het design opnieuw moeten maken in een stijl die ik niet mooi vond, waardoor mijn motivatie lager lag.
+* Ik had deze periode soms moeite met de focus van de opleiding, wat mijn motivatie beïnvloedde
+
+✅ Doelen voor Sprint 4
+* Een template maken voor issues om beter te kunnen documenteren.
+* Mijn learning journal dagelijks of wekelijks bijhouden met reflecties, bronnen en notities.
+* Meer CSS-challenges oefenen, bijvoorbeeld via 100 CSS Challenges.
+* Een betere balans vinden tussen de opdracht van de opdrachtgever en mijn eigen leerprojecten.
 
 ---
 
