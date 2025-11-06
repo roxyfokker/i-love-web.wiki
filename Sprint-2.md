@@ -50,12 +50,8 @@ Sprint 0: in het begin kan het even duren voordat alle content beschikbaar is, m
 ---
 
 ## 📚 Overzicht van Bronnen
-> *(Je kunt deze tabel ook in een aparte wiki-pagina “Bronnen.md” zetten en hier naartoe linken.)*
 
-| Thema | Bron | Type | Opmerking |
-|:------|:-----|:-----|:-----------|
-| | | |
-| | | |
+
 
 ---
 
