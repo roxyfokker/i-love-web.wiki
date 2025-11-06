@@ -125,7 +125,9 @@ bronnen die ik heb gebruikt maar niet bewaren
 | **Deeltaak** | [📁 WCAG Audit](https://github.com/Rox-Codelabs/wcag-audit) |
 
 ---
-##🪞 Reflectie
+
+## 🪞 Reflectie
+
 Ik heb de feedback van de opdrachtgever verwerkt en veel leuke dingen geleerd, zoals over CSS hamburger toegankelijkheid.
 De lezing van Vassilis vond ik ontzettend leuk en interessant.
 Wat ik deze sprint lastig vond, was dat ik het design van de website opnieuw moest maken in een stijl die ik persoonlijk niet mooi vind — daardoor had ik moeite om er gemotiveerd aan te werken.
