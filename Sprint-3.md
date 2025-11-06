@@ -11,9 +11,12 @@ De sprint All human gaat over de mensen waarvoor we websites maken. Hoe kan je e
 ---
 
 ## 🔍 Samenvatting van voortgang
-- ✨ Wat heb ik geleerd?  
-- 📦 Welke deliverables zijn afgerond?  
-- 🧰 Welke bronnen of tools waren het nuttigst?  
+- Toegankelijkheid leren testen en verbeteren (WCAG + Lighthouse)
+- Feedback van opdrachtgever verwerken
+- :root-variabelen
+- Hi-fi redesign
+- CSS-only hamburger menu
+- Leren documenteren in Wiki + README
 
 ---
 
