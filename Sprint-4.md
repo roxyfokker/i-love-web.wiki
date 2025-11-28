@@ -1,3 +1,5 @@
+# Betekenis emoji's 
+
 🫣 Ik ben hier nog niet aan toe gekomen.
 
 😅 Ik heb hiermee gexperimenteerd maar ik weet nog niet goed wat dit is.
@@ -6,7 +8,7 @@
 
 🍗 I got this.
 
-
+## Vragen semester 1 
 **Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.**
 > 🤓🍗 
  
