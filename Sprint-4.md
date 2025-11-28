@@ -1,4 +1,96 @@
-# Betekenis emoji's 
+# 🌻 Sprint 4: Look and feel 
+
+## 📅 Periode
+10/11 t/m 28/11
+
+---
+
+## 🗂️ Hoofdthema’s
+In de vierde sprint, Look and Feel leer je onderdelen van een website te ontwerpen en maken binnen een bestaande huisstijl.
+De focus van deze sprint ligt op het toepassen van een huisstijl en het maken van formulieren.
+
+---
+
+## 🔍 Samenvatting van voortgang
+
+
+---
+
+## ❤️ We Love Web – Lezing Notities
+**🎤 Lezing:** 
+**👤 Spreker:** 
+**📅 Datum:**
+**🌐 Referentie** 
+
+🧠 Notities lezing – Vasilis van Gemert
+
+
+
+> ✍️ **Kerninzichten**  
+
+
+**💭 Reflectie:**  
+
+
+---
+
+## 📚 Overzicht van Bronnen
+| Link | Categorie | Opmerking |
+|------|-----------|-----------|
+
+
+
+bronnen die ik heb gebruikt maar niet bewaren 
+| Link | Categorie | Opmerking |
+|------|-----------|-----------|
+
+
+---
+
+## 🧩 Koppelingen naar Leertaak- en Deeltaak-repositories
+
+| Type | Repo | Beschrijving |
+|:-----|:-----|:--------------|
+| **Leertaak 1** | [📁  ]() |
+| **Deeltaak** | [📁 ]() |
+
+---
+
+## 🪞 Reflectie Sprint 4
+
+Deze sprint was best pittig door de samenwerking. Ik heb geprobeerd rustig te blijven, hulp aan te bieden en dingen via issues duidelijk te maken, maar er werd weinig mee gedaan. Daardoor heb ik uiteindelijk veel taken zelf opgepakt, wat me veel tijd en energie kostte. Hierdoor had ik minder tijd voor mijn eigen project en kon ik niet iets laten zien waar ik echt trots op was.
+
+Toch heb ik veel geleerd: vooral over formulieren bouwen, de gezamenlijke stylesheet, en hoe fijn het werkt om issues te gebruiken om mijn proces te documenteren. De feedback van Cyd was super waardevol — ik leerde veel over height vs padding, theme-variabelen en nettere code. Ook het gesprek met een tweedejaars gaf me motivatie en nieuwe ideeën.
+
+Ik merk dat ik door stress sneller begin aan nieuwe taken (die nog “schoon” voelen), terwijl ik de dingen waar ik achterloop uitstel. Dat wil ik volgende sprint beter aanpakken.
+
+🌿 Wat goed ging
+* Veel geleerd over formulieren en de gezamenlijke stylesheet.
+* Issues gebruikt als fijne manier van documenteren.
+* Heel veel goede feedback gekregen van Cyd.
+* Gesprek met een tweedejaars gaf motivatie.
+* Bijna elke dag iets van reflectie geschreven.
+
+⚡ Wat lastig was
+* Samenwerking: weinig inzet, genegeerde feedback en extra werk.
+* Moeite met grenzen aangeven en soms mezelf naar beneden praten.
+* Weinig tijd voor mijn eigen project.
+* Stress door achterlopen en daardoor moeilijk starten.
+* Laat ontvangen GitHub-feedback van docenten.
+
+✅ Doelen voor Sprint 4
+*Duidelijker communiceren zonder mezelf neer te halen.
+*Eerder beginnen aan de opdracht voor de opdrachtgever.
+*Issue-template maken om overzicht te houden.
+*CSS-challenges oefenen (bijv. 100 CSS Challenges).
+*Beter omgaan met stress en sneller beginnen aan lastige taken.
+*Meer leren over scroll-animaties.
+
+--- 
+
+
+# Vragenlijst inzicht eigen vermogen:
+## Betekenis emoji's 
 
 🫣 Ik ben hier nog niet aan toe gekomen.
 
@@ -68,3 +160,8 @@
  
 **Ik weet wat UI events en event properties zijn, hoe ik verschillende UI events in JavaScript kan gebruiken, en wat een callback functie is.**
 > 🫣
+
+---
+
+⬅️ [Terug naar Dagelijks Logboek](Dagelijks-Logboek)  
+⬆️ [Naar Wiki Home](Home)
