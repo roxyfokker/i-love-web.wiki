@@ -1,7 +1,11 @@
-🫣 Ik ben hier nog niet aan toe gekomen
-😅 Ik heb hiermee gexperimenteerd maar ik weet nog niet goed wat dit is 
-🤓 Ik begrijp dit, maar ik kan het nog niet (helemaal) zelfstandig toepassen
-🍗 I got this
+🫣 Ik ben hier nog niet aan toe gekomen.
+
+😅 Ik heb hiermee gexperimenteerd maar ik weet nog niet goed wat dit is.
+
+🤓 Ik begrijp dit, maar ik kan het nog niet (helemaal) zelfstandig toepassen.
+
+🍗 I got this.
+
 
 **Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.**
 > 🤓🍗 
