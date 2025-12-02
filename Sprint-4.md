@@ -157,13 +157,28 @@ De lezing liet zien hoe belangrijk een sterk, goed gestructureerd design system 
 ## 📚 Overzicht van Bronnen
 | Link | Categorie | Opmerking |
 |------|-----------|-----------|
-
+| [Zeroheight Styleguide](https://zeroheight.com/726f8c765/p/75e137-digital-overview) | styleguide inspiratie | handige link |
+| [Dzosoft Border Radius Generator](https://www.dzosoft.com/how-do-you-make-a-border-radius-round-in-css) | border radius generator | handige link |
+| [Artcrush – mobo-x](https://www.artcrush.com/works/mobo-x) | inspiratie | ter bekijken |
+| [Nerdy.dev – Custom Prop Categories](https://nerdy.dev/custom-prop-categories) | css | later bekijken |
+| [OA.mg](https://oa.mg/) | research | handige link |
+| [Gestalt Principles](https://www.gestaltprinciples.com/) | inspiratie | handige link gestalt |
+| [Joost – Form states (CodePen)](https://codepen.io/joostf/pen/VKyPxZ) | form states | bewaren |
+| [MDN – :user-valid](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:user-valid) | css selector | bewaren |
+| [MDN – @starting-style](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@starting-style) | css at-rule | handige link |
+| [MDN – transition-behavior](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition-behavior) | css property | handige link |
+| [FDND – Carrousel workshop](https://github.com/fdnd-task/workshop-pe-carrousel-in-sveltekit) | inspiratie | bewaren |
+| [Look & Feel Submodule Guide](https://github.com/Rox-Codelabs/look-and-feel-corporate-identity/issues/16) | guide | bewaarlink / submodule |
 
 
 bronnen die ik heb gebruikt maar niet bewaren 
+
 | Link | Categorie | Opmerking |
 |------|-----------|-----------|
-
+| [Brad Frost – Interface Inventory](https://bradfrost.com/blog/post/interface-inventory/) | interface inventory | gebruikt |
+| [YouTube – CSS Loading Animation](https://www.youtube.com/watch?v=-d3duNFG45k&list=PLpwngcHZlPadm9QYehuQLqIgbyYtbA1OP) | css loading animation | gebruikt |
+| [YouTube – Figma Component Tutorial](https://www.youtube.com/watch?v=KnmxD8LvHmA) | figma component | gebruikt |
+| [CSS-Tricks – Link Hover Effects](https://css-tricks.com/having-fun-with-link-hover-effects/) | link hover | gebruikt |
 
 ---
 
