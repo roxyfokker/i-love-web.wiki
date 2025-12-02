@@ -1,13 +1,12 @@
-
+## 1. Later bekijken / inspiratie / handige links
 | Link | Categorie / Onderwerp | Opmerking |
-|------|------------------------|------------|
+|------|---------------------|-----------|
 | [State of CSS 2025](https://2025.stateofcss.com/en-US/) | CSS trends | Later bekijken |
 | [CSS Day](https://sinds1971.nl/cssday/) | Inspiratie | Leuk / Later bekijken |
 | [CodePen zYmbxQv](https://codepen.io/shooft/live/zYmbxQv) | CSS | Leuk + Later bekijken |
 | [CodePen PoyVaQL](https://codepen.io/shooft/live/PoyVaQL) | CSS | Leuk + Later bekijken |
 | [Mouse Pointer Animations](https://medium.com/codeelevation/10-mouse-pointer-animations-with-css-and-javascript-230ccc8ce0a2) | CSS / JS | Leuk + Later bekijken |
 | [Kinsta – Afbeeldingen stylen](https://kinsta.com/nl/blog/css-styling-afbeeldingen/) | CSS img | Later bekijken |
-| [GitHub Pull Requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) | GitHub | Gebruikt |
 | [GitHub Issue Template](https://github.com/Rox-Codelabs/your-tribe-profile-card/issues/templates/edit) | GitHub | Later bekijken |
 | [Codedex](https://www.codedex.io/) | Online leren | Later bekijken |
 | [GitHub Tasklists](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/about-tasklists) | GitHub | Later bekijken |
@@ -25,59 +24,68 @@
 | [Coolors palette](https://coolors.co/1a5e63-00c1ca-f0f1eb-988f2a-95190c) | Tool | Handige link |
 | [Flaticon social media](https://www.flaticon.com/free-icons/social-media) | Tool | Handige link |
 | [CSS Clip Path Generator](https://www.cssportal.com/css-clip-path-generator/) | Tool | Handige link |
-| [Cosmos.so Onboarding](https://www.cosmos.so/onboarding) | inspiratie | handige link |
-| [Awwwards](https://www.awwwards.com/) | inspiratie | handige link |
-| [Fancy border radius](https://9elements.github.io/fancy-border-radius/#72.60.64.44--) | fancy border radius | handige link |
-| [Getwaves.io](https://getwaves.io/) | wave generator | handige link |
-| [Neumorphism.io](https://neumorphism.io/#e0e0e0) | neomorphism | handige link |
-| [Whirl](https://whirl.netlify.app/) | whirl | handige link |
-| [CSS color filter generator](https://wpdean.com/css-color-filter-generator/?utm_source=chatgpt.com) | filter generator | handige link |
-| [Color wheel picker](https://wpdean.com/color-wheel/) | color wheel | handige link |
-| [FreeFrontend sliders](https://freefrontend.org/css-beautiful-sliders?utm_source=chatgpt.com) | beautiful sliders | later bekijken |
-| [Dribbble filter slider](https://dribbble.com/search/filter-slider?utm_source=chatgpt.com) | inspiratie | handige link |
-| [Nexal Studio](https://nexal.studio/) | inspiratie | later bekijken |
-| [S-U-C-C-E-S-S](https://www.s-u-c-c-e-s-s.com/#concept) | inspiratie | later bekijken |
-| [DS-K](https://ds-k.site/) | inspiratie | later bekijken |
-| [Tom Sears](https://www.tomsears.me/) | inspiratie | later bekijken |
-| [Boscher](https://boscher.fr/) | inspiratie | later bekijken |
-| [NS BUAS](https://ns.buas.es/) | inspiratie | later bekijken |
-| [SPKTR](https://spktr.fr/expertises/) | inspiratie | later bekijken |
-| [Museo Thyssen](https://www.museothyssen.org/webdocs/conectathyssen/volver-naturaleza/en/) | inspiratie | later bekijken |
-| [Druh.in](https://druh.in/) | inspiratie | later bekijken |
-| [Smartdevicetec](https://smartdevicetec.com/) | inspiratie | later bekijken |
-| [Henry Northington](https://www.henrynorthington.com/) | inspiratie | later bekijken |
-| [Toolkit for the Inbetween](https://toolkitfortheinbetween.com/) | inspiratie van opdrachtgever | later bekijken |
-| [Detroit Future City](https://detroitfuturecity.com/resources/research/) | inspiratie van opdrachtgever | later bekijken |
-| [Alternative Camden](https://alternativecamden.com/Ideas) | inspiratie van opdrachtgever | later bekijken |
-| [GitHub - Commit messages](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/changing-a-commit-message) | GitHub commit message | later bekijken |
-| [en.hcsparta.cz](https://en.hcsparta.cz/) | inspiratie | later bekijken |
-| [Vroegzat.nl](https://vroegzat.nl/) | inspiratie | later bekijken |
-| [Website mockup generator](https://websitemockupgenerator.com/) | mockup generator | handige link |
-| [What is my viewport](https://whatismyviewport.com/) | viewport size | handige link |
-| [CSS Grid Generator](https://cssgridgenerator.io/) | css generator | handige link |
-| [Cieden - Shadows and visual hierarchy](https://cieden.com/book/sub-atomic/shadows/shadows-and-visual-hierarchy) | css shadows | later lezen |
-| [Polypane](https://polypane.app/) | polypane | later bekijken, handige link |
-| [Deque University - Button name](https://dequeuniversity.com/rules/axe/4.7/button-name) | css button text | later bekijken |
-| [Blobmaker](https://www.blobmaker.app/) | blob maker | handige link |
-| [Vasilis.nl](https://vasilis.nl/) | inspiratie | later bekijken |
-| [Deque University - NVDA keyboard shortcuts](https://dequeuniversity.com/screenreaders/nvda-keyboard-shortcuts) | nvda keyboard shortcuts | handige link |
-| [CSSDay 2025 recordings](https://cssday.nl/2025-recordings.html) | event | later bekijken |
-| [Border-none.net 2023](https://border-none.net/2023/) | event | later bekijken |
-| [Markdown Guide - Cheat Sheet](https://www.markdownguide.org/cheat-sheet/) | markdown syntax cheat sheet | handige link |
-| [EverythingWeb.org](https://everythingweb.org/) | minor | later bekijken |
-| [Tonsky - Syntax highlighting](https://tonsky.me/blog/syntax-highlighting/) | fun read | later bekijken |
-| [LoveNonsense - One life, one change](https://lovenonsense.com/2025/one-life-one-change/) | inspiratie | later bekijken |
-| [Flukeout](https://flukeout.github.io/) | css selectors | spelletje |
-| [CSSGradient.io](https://cssgradient.io/) | css gradient generator | handige link |
+| [Cosmos.so Onboarding](https://www.cosmos.so/onboarding) | inspiratie | Handige link |
+| [Awwwards](https://www.awwwards.com/) | inspiratie | Handige link |
+| [Fancy border radius](https://9elements.github.io/fancy-border-radius/#72.60.64.44--) | fancy border radius | Handige link |
+| [Getwaves.io](https://getwaves.io/) | wave generator | Handige link |
+| [Neumorphism.io](https://neumorphism.io/#e0e0e0) | neomorphism | Handige link |
+| [Whirl](https://whirl.netlify.app/) | whirl | Handige link |
+| [CSS color filter generator](https://wpdean.com/css-color-filter-generator/?utm_source=chatgpt.com) | filter generator | Handige link |
+| [Color wheel picker](https://wpdean.com/color-wheel/) | color wheel | Handige link |
+| [FreeFrontend sliders](https://freefrontend.org/css-beautiful-sliders?utm_source=chatgpt.com) | beautiful sliders | Later bekijken |
+| [Dribbble filter slider](https://dribbble.com/search/filter-slider?utm_source=chatgpt.com) | inspiratie | Handige link |
+| [Nexal Studio](https://nexal.studio/) | inspiratie | Later bekijken |
+| [S-U-C-C-E-S-S](https://www.s-u-c-c-e-s-s.com/#concept) | inspiratie | Later bekijken |
+| [DS-K](https://ds-k.site/) | inspiratie | Later bekijken |
+| [Tom Sears](https://www.tomsears.me/) | inspiratie | Later bekijken |
+| [Boscher](https://boscher.fr/) | inspiratie | Later bekijken |
+| [NS BUAS](https://ns.buas.es/) | inspiratie | Later bekijken |
+| [SPKTR](https://spktr.fr/expertises/) | inspiratie | Later bekijken |
+| [Museo Thyssen](https://www.museothyssen.org/webdocs/conectathyssen/volver-naturaleza/en/) | inspiratie | Later bekijken |
+| [Druh.in](https://druh.in/) | inspiratie | Later bekijken |
+| [Smartdevicetec](https://smartdevicetec.com/) | inspiratie | Later bekijken |
+| [Henry Northington](https://www.henrynorthington.com/) | inspiratie | Later bekijken |
+| [Toolkit for the Inbetween](https://toolkitfortheinbetween.com/) | inspiratie van opdrachtgever | Later bekijken |
+| [Detroit Future City](https://detroitfuturecity.com/resources/research/) | inspiratie van opdrachtgever | Later bekijken |
+| [Alternative Camden](https://alternativecamden.com/Ideas) | inspiratie van opdrachtgever | Later bekijken |
+| [GitHub - Commit messages](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/changing-a-commit-message) | GitHub commit message | Later bekijken |
+| [en.hcsparta.cz](https://en.hcsparta.cz/) | inspiratie | Later bekijken |
+| [Vroegzat.nl](https://vroegzat.nl/) | inspiratie | Later bekijken |
+| [Website mockup generator](https://websitemockupgenerator.com/) | mockup generator | Handige link |
+| [What is my viewport](https://whatismyviewport.com/) | viewport size | Handige link |
+| [CSS Grid Generator](https://cssgridgenerator.io/) | css generator | Handige link |
+| [Cieden - Shadows and visual hierarchy](https://cieden.com/book/sub-atomic/shadows/shadows-and-visual-hierarchy) | css shadows | Later lezen |
+| [Polypane](https://polypane.app/) | polypane | Later bekijken, handige link |
+| [Deque University - Button name](https://dequeuniversity.com/rules/axe/4.7/button-name) | css button text | Later bekijken |
+| [Blobmaker](https://www.blobmaker.app/) | blob maker | Handige link |
+| [Vasilis.nl](https://vasilis.nl/) | inspiratie | Later bekijken |
+| [Deque University - NVDA keyboard shortcuts](https://dequeuniversity.com/screenreaders/nvda-keyboard-shortcuts) | nvda keyboard shortcuts | Handige link |
+| [CSSDay 2025 recordings](https://cssday.nl/2025-recordings.html) | event | Later bekijken |
+| [Border-none.net 2023](https://border-none.net/2023/) | event | Later bekijken |
+| [Markdown Guide - Cheat Sheet](https://www.markdownguide.org/cheat-sheet/) | markdown syntax cheat sheet | Handige link |
+| [EverythingWeb.org](https://everythingweb.org/) | minor | Later bekijken |
+| [Tonsky - Syntax highlighting](https://tonsky.me/blog/syntax-highlighting/) | fun read | Later bekijken |
+| [LoveNonsense - One life, one change](https://lovenonsense.com/2025/one-life-one-change/) | inspiratie | Later bekijken |
+| [Flukeout](https://flukeout.github.io/) | css selectors | Spelletje |
+| [CSSGradient.io](https://cssgradient.io/) | css gradient generator | Handige link |
+| [Joost – Form states (CodePen)](https://codepen.io/joostf/pen/VKyPxZ) | form states | bewaren |
+| [MDN – :user-valid](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:user-valid) | css selector | bewaren |
+| [MDN – @starting-style](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@starting-style) | css at-rule | handige link |
+| [MDN – transition-behavior](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition-behavior) | css property | handige link |
 
 
 
 
 
 
-Gebruikte bronnen maar niet bewaren
+
+
+
+
+## 2. Gebruikte bronnen
 | Link | Categorie / Onderwerp | Opmerking |
-|------|------------------------|------------|
+|------|---------------------|-----------|
+| [GitHub Pull Requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) | GitHub | Gebruikt |
 | [MDN Attribute selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Attribute_selectors) | CSS | Gebruikt |
 | [Josh W Comeau – SVG](https://www.joshwcomeau.com/svg/friendly-introduction-to-svg/) | CSS / SVG | Gebruikt / Referentie |
 | [MDN img element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img) | HTML img | Gebruikt |
@@ -135,52 +143,42 @@ Gebruikte bronnen maar niet bewaren
 | [W3Schools hr styling](https://www.w3schools.com/howto/howto_css_style_hr.asp) | CSS hr styling | Gebruikt |
 | [StackOverflow blur border](https://stackoverflow.com/questions/46135078/can-i-blur-the-border-of-a-div-css) | CSS blur border | Gebruikt |
 | [W3Schools HTML comment](https://www.w3schools.com/tags/tag_comment.asp) | HTML comment | Gebruikt |
-| [Frankwatching - Ultieme debriefing checklist](https://www.frankwatching.com/archive/2020/09/10/ultieme-debriefing-checklist-11-stappen/) | debriefing | gebruikt |
-| [Joho - Goede briefing en debriefing](https://www.joho.org/en/hoe-stel-je-een-goede-briefing-en-debriefing-op-voor-je-onderzoeksrapportage) | debriefing | gebruikt |
-| [MDN - HTML link element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/link) | html link | gebruikt |
-| [W3Schools - CSS object-fit](https://www.w3schools.com/css/css3_object-fit.asp) | html link | gebruikt |
-| [MDN - CSS grid layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout) | css grid layout | gebruikt |
-| [MDN - Box alignment in block/abspos/tables](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_alignment/Box_alignment_in_block_abspos_tables) | positioning | gebruikt |
-| [CSS-Tricks - A guide to flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) | css flexbox | gebruikt |
-| [MDN - Aligning items in a flex container](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout/Aligning_items_in_a_flex_container) | css flexbox | gebruikt |
-| [MDN - Grid template rows](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-template-rows) | css grid | gebruikt |
-| [UXVerse Studio - Flexbox & CSS grid](https://www.uxversestudio.com/blog/why-ui-designers-should-understand-flexbox-and-css-grid) | css grid | gebruikt |
-| [MDN - repeat()](https://developer.mozilla.org/en-US/docs/Web/CSS/repeat) | css grid | gebruikt |
-| [MDN - Basic concepts of grid layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Basic_concepts_of_grid_layout) | css grid | gebruikt |
-| [MDN - Grid layout relation with other layout methods](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Relationship_of_grid_layout_with_other_layout_methods) | css grid | gebruikt |
-| [StackOverflow - Remove horizontal scrollbar](https://stackoverflow.com/questions/4405954/how-do-i-remove-the-horizontal-scrollbar-in-a-div) | horizontal scrollbar css | gebruikt |
-| [MDN - Grid area](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-area) | css grid | gebruikt |
-| [MDN - CSS float](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/float) | css float | gebruikt |
-| [MDN - Vertical align](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/vertical-align) | css align | gebruikt |
-| [YouTube - CSS masonry](https://www.youtube.com/watch?v=KrPz_wmBsAE) | css masonry | gebruikt |
-| [MDN - Masonry layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Masonry_layout) | css masonry | gebruikt |
-| [Iconmonstr](https://iconmonstr.com/) | icons download | gebruikt |
-| [MDN - Fieldset element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/fieldset) | html fieldset | gebruikt |
-| [MDN - Box-shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow) | box-shadow | gebruikt |
-| [W3Schools - CSS align](https://www.w3schools.com/css/css_align.asp) | css align | gebruikt |
-| [GitHub Docs - About READMEs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) | GitHub read me | gebruikt |
-| [Reddit - Industry standard breakpoints](https://www.reddit.com/r/css/comments/v9o6gc/what_is_the_industry_standard_breakpoints_css/) | breakpoint | gebruikt |
-| [MDN - CSS fit-content](https://developer.mozilla.org/en-US/docs/Web/CSS/fit-content) | css fit content | gebruikt |
-| [Cieden - Shadows and buttons](https://cieden.com/book/sub-atomic/shadows/shadows-and-buttons) | buttons | gebruikt |
-| [MDN - Add JavaScript to web page](https://developer.mozilla.org/en-US/docs/Web/HTML/How_to/Add_JavaScript_to_your_web_page) | javascript | gebruikt |
-| [YouTube - SVG file in VSCode](https://www.youtube.com/watch?v=i3qheqwAnfI) | svg file | gebruikt |
-| [YouTube - Fonts](https://www.youtube.com/watch?v=AAU25Fo4bFY) | font | gebruikt |
-| [MDN - CSS nesting](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting) | css nesting | gebruikt |
-| [MDN - Input checkbox](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/checkbox) | input type checkbox | gebruikt |
-| [MDN - :checked selector](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:checked) | :checked | gebruikt |
-| [Polypane](https://polypane.app/) | polypane | later bekijken, handige link |
-| [Deque University - Button name](https://dequeuniversity.com/rules/axe/4.7/button-name) | css button text | later bekijken |
-| [Blobmaker](https://www.blobmaker.app/) | blob maker | handige link |
-| [Vasilis.nl](https://vasilis.nl/) | inspiratie | later bekijken |
-| [Deque University - NVDA keyboard shortcuts](https://dequeuniversity.com/screenreaders/nvda-keyboard-shortcuts) | nvda keyboard shortcuts | handige link |
-| [CSSDay 2025 recordings](https://cssday.nl/2025-recordings.html) | event | later bekijken |
-| [Border-none.net 2023](https://border-none.net/2023/) | event | later bekijken |
-| [Markdown Guide - Cheat Sheet](https://www.markdownguide.org/cheat-sheet/) | markdown syntax cheat sheet | handige link |
-| [EverythingWeb.org](https://everythingweb.org/) | minor | later bekijken |
-| [Tonsky - Syntax highlighting](https://tonsky.me/blog/syntax-highlighting/) | fun read | later bekijken |
-| [LoveNonsense - One life, one change](https://lovenonsense.com/2025/one-life-one-change/) | inspiratie | later bekijken |
-| [Flukeout](https://flukeout.github.io/) | css selectors | spelletje |
-| [CSSGradient.io](https://cssgradient.io/) | css gradient generator | handige link |
-
-
-
+| [Frankwatching - Ultieme debriefing checklist](https://www.frankwatching.com/archive/2020/09/10/ultieme-debriefing-checklist-11-stappen/) | debriefing | Gebruikt |
+| [Joho - Goede briefing en debriefing](https://www.joho.org/en/hoe-stel-je-een-goede-briefing-en-debriefing-op-voor-je-onderzoeksrapportage) | debriefing | Gebruikt |
+| [MDN - HTML link element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/link) | html link | Gebruikt |
+| [W3Schools - CSS object-fit](https://www.w3schools.com/css/css3_object-fit.asp) | html link | Gebruikt |
+| [MDN - CSS grid layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout) | css grid layout | Gebruikt |
+| [MDN - Box alignment in block/abspos/tables](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_alignment/Box_alignment_in_block_abspos_tables) | positioning | Gebruikt |
+| [CSS-Tricks - A guide to flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) | css flexbox | Gebruikt |
+| [MDN - Aligning items in a flex container](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout/Aligning_items_in_a_flex_container) | css flexbox | Gebruikt |
+| [MDN - Grid template rows](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-template-rows) | css grid | Gebruikt |
+| [UXVerse Studio - Flexbox & CSS grid](https://www.uxversestudio.com/blog/why-ui-designers-should-understand-flexbox-and-css-grid) | css grid | Gebruikt |
+| [MDN - repeat()](https://developer.mozilla.org/en-US/docs/Web/CSS/repeat) | css grid | Gebruikt |
+| [MDN - Basic concepts of grid layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Basic_concepts_of_grid_layout) | css grid | Gebruikt |
+| [MDN - Grid layout relation with other layout methods](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Relationship_of_grid_layout_with_other_layout_methods) | css grid | Gebruikt |
+| [StackOverflow - Remove horizontal scrollbar](https://stackoverflow.com/questions/4405954/how-do-i-remove-the-horizontal-scrollbar-in-a-div) | horizontal scrollbar css | Gebruikt |
+| [MDN - Grid area](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-area) | css grid | Gebruikt |
+| [MDN - CSS float](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/float) | css float | Gebruikt |
+| [MDN - Vertical align](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/vertical-align) | css align | Gebruikt |
+| [YouTube - CSS masonry](https://www.youtube.com/watch?v=KrPz_wmBsAE) | css masonry | Gebruikt |
+| [MDN - Masonry layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Masonry_layout) | css masonry | Gebruikt |
+| [Iconmonstr](https://iconmonstr.com/) | icons download | Gebruikt |
+| [MDN - Fieldset element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/fieldset) | html fieldset | Gebruikt |
+| [MDN - Box-shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow) | box-shadow | Gebruikt |
+| [W3Schools - CSS align](https://www.w3schools.com/css/css_align.asp) | css align | Gebruikt |
+| [GitHub Docs - About READMEs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) | GitHub read me | Gebruikt |
+| [Reddit - Industry standard breakpoints](https://www.reddit.com/r/css/comments/v9o6gc/what_is_the_industry_standard_breakpoints_css/) | breakpoint | Gebruikt |
+| [MDN - CSS fit-content](https://developer.mozilla.org/en-US/docs/Web/CSS/fit-content) | css fit content | Gebruikt |
+| [Cieden - Shadows and buttons](https://cieden.com/book/sub-atomic/shadows/shadows-and-buttons) | buttons | Gebruikt |
+| [MDN - Add JavaScript to web page](https://developer.mozilla.org/en-US/docs/Web/HTML/How_to/Add_JavaScript_to_your_web_page) | javascript | Gebruikt |
+| [YouTube - SVG file in VSCode](https://www.youtube.com/watch?v=i3qheqwAnfI) | svg file | Gebruikt |
+| [YouTube - Fonts](https://www.youtube.com/watch?v=AAU25Fo4bFY) | font | Gebruikt |
+| [MDN - CSS nesting](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting) | css nesting | Gebruikt |
+| [MDN - Input checkbox](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/checkbox) | input type checkbox | Gebruikt |
+| [MDN - :checked selector](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:checked) | :checked | Gebruikt |
+| [Brad Frost – Interface Inventory](https://bradfrost.com/blog/post/interface-inventory/) | interface inventory | gebruikt |
+| [YouTube – CSS Loading Animation](https://www.youtube.com/watch?v=-d3duNFG45k&list=PLpwngcHZlPadm9QYehuQLqIgbyYtbA1OP) | css loading animation | gebruikt |
+| [YouTube – Figma Component Tutorial](https://www.youtube.com/watch?v=KnmxD8LvHmA) | figma component | gebruikt |
+| [CSS-Tricks – Link Hover Effects](https://css-tricks.com/having-fun-with-link-hover-effects/) | link hover | gebruikt |
+| [FDND – Carrousel workshop](https://github.com/fdnd-task/workshop-pe-carrousel-in-sveltekit) | inspiratie | bewaren |
+| [Look & Feel Submodule Guide](https://github.com/Rox-Codelabs/look-and-feel-corporate-identity/issues/16) | guide | bewaarlink / submodule |
