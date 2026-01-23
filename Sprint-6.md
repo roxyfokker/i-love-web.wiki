@@ -56,7 +56,7 @@ Ik weet wat in CSS specificity, cascade en inheritance betekenen, en kan deze on
 
 Ik weet verschillende Gestalt wetten te benoemen en kan ze inzetten om ontwerpen beter (of slechter) te maken.
 
-> 🤓🍗
+> 🤓🍗 [Gestald principes](https://github.com/Rox-Codelabs/look-and-feel-corporate-identity/issues/19)
 
 Ik weet hoe ik in HTML formulieren en formulierelementen maak, hoe ik validatieregels in HTML attributen meegeef, hoe ik verschillende states kan stylen met CSS en wat het verschil is tussen een placeholder en een label.
 
@@ -64,7 +64,7 @@ Ik weet hoe ik in HTML formulieren en formulierelementen maak, hoe ik validatier
 
 Ik weet wat Custom Properties in CSS zijn, waarom ze zo heten, hoe je ze gebruikt en dynamisch inzet, en hoe ze samenwerken met specificity, cascade en inheritance.
 
-> 🤓
+> 🤓 [custom properties](https://github.com/Rox-Codelabs/the-startup-responsive-interactive-website/blob/30870b6eda8a0c24263acdba66c335c5c0177c4f/css/stylesheet.css#L91-L131)
 
 Ik weet de basis van programmeren, zoals variabelen, functies, loops en data types, en ik weet wat het verschil is tussen een imperatieve taal en een declaratieve taal.
 
@@ -72,7 +72,7 @@ Ik weet de basis van programmeren, zoals variabelen, functies, loops en data typ
 
 Ik weet wat keyframe animaties in CSS zijn, hoe je ze kunt gebruiken, hoe ze verschillen van transitions, en wanneer je wat inzet.
 
-> 🤓
+> 🤓  [keyframes](https://github.com/Rox-Codelabs/ui-events/blob/734038a005d729d9ab872ffc6e62927b28050fec/style.css#L108-L172)
 
 Ik weet het verschil tussen feedback en feedforward in een User Interface, hoe die samenwerken, en hoe duidelijke labels de User Interface beter kunnen maken.
 
@@ -80,12 +80,12 @@ Ik weet het verschil tussen feedback en feedforward in een User Interface, hoe d
 
 Ik weet wat een gebruikerstest is, hoe je deze voorbereidt, en hoe je met een user story, testplan, scenario en observeren tot bruikbare testresultaten komt.
 
-> 🤓
+> 🤓 [interactie](https://github.com/Rox-Codelabs/the-startup-responsive-interactive-website/issues/8)
 
 Ik weet hoe ik in JavaScript via het Document Object Model met querySelector, addEventListener en classList micro-interacties toe kan voegen aan mijn website.
 
-> 🤓
+> 🤓 [js](https://github.com/Rox-Codelabs/the-startup-responsive-interactive-website/blob/30870b6eda8a0c24263acdba66c335c5c0177c4f/js/script.js#L4-L43)
 
 Ik weet wat UI events en event properties zijn, hoe ik verschillende UI events in JavaScript kan gebruiken, en wat een callback functie is.
 
-> 😅
+> 😅 [Ui-events](https://github.com/Rox-Codelabs/ui-events/issues)
