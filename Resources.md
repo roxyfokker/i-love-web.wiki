@@ -72,7 +72,24 @@
 | [MDN – :user-valid](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:user-valid) | css selector | bewaren |
 | [MDN – @starting-style](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@starting-style) | css at-rule | handige link |
 | [MDN – transition-behavior](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition-behavior) | css property | handige link |
-
+| [Interface Inventory – Brad Frost](https://bradfrost.com/blog/post/interface-inventory/) | interface inventaris | gebruikt |
+| [Zeroheight Styleguide](https://zeroheight.com/726f8c765/p/75e137-digital-overview) | styleguide inspiratie | handige link |
+| [CSS Loading Animation – YouTube](https://www.youtube.com/watch?v=-d3duNFG45k&list=PLpwngcHZlPadm9QYehuQLqIgbyYtbA1OP) | animatie / CSS | gebruikt |
+| [Border Radius Generator – Dzosoft](https://www.dzosoft.com/how-do-you-make-a-border-radius-round-in-css) | CSS | handige link |
+| [Figma Component – YouTube](https://www.youtube.com/watch?v=KnmxD8LvHmA) | Figma / UI | gebruikt |
+| [Gestalt Principles](https://www.gestaltprinciples.com/) | inspiratie | gebruikt · handige link gestalt |
+| [Form States – CodePen Joost](https://codepen.io/joostf/pen/VKyPxZ) | UI / forms | bewaren · handige link |
+| [MDN – :user-valid](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:user-valid) | CSS selector | gebruikt · bewaren |
+| [MDN – @starting-style](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@starting-style) | CSS at-rule | handige link · bewaren |
+| [MDN – transition-behavior](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition-behavior) | CSS property | handige link |
+| [FDND – Carrousel Workshop](https://github.com/fdnd-task/workshop-pe-carrousel-in-sveltekit) | inspiratie / SvelteKit | bewaren |
+| [Look & Feel Submodule Guide](https://github.com/Rox-Codelabs/look-and-feel-corporate-identity/issues/16) | guide | handige link / submodule |
+| [Three Corners Sunny Beach Resort – Royal.nl](https://royal.nl/egypte/three-corners-sunny-beach-resort?datum=2026-05-04) | project | project van Krijn · indenting overal gelijk · submenu met bump/ruimte eromheen zodat je er niet meteen uit gaat |
+| [Fitts’s Law in UI/UX Design](https://arpit-batri.medium.com/fitts-law-in-ui-ux-design-41fe6e71aa23) | UX principe | handige link |
+| [Disney’s Motion Principles](https://medium.com/@ruthiran_b/disneys-motion-principles-in-designing-interface-animations-9ac7707a2b43) | animatie / motion | handige link |
+| [W3C – Alt Text Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) | toegankelijkheid | handige link · alt decision tree |
+| [Semantic Break-out Button](https://piccalil.li/blog/create-a-semantic-break-out-button-to-make-an-entire-element-clickable/) | HTML / CSS | breakout button · handige link |
+| [MDN – ARIA (First rule of ARIA)](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA#:~:text=the%20first%20rule%20of%20aria) | toegankelijkheid | referentie · ARIA |
 
 
 
@@ -182,3 +199,8 @@
 | [CSS-Tricks – Link Hover Effects](https://css-tricks.com/having-fun-with-link-hover-effects/) | link hover | gebruikt |
 | [FDND – Carrousel workshop](https://github.com/fdnd-task/workshop-pe-carrousel-in-sveltekit) | inspiratie | bewaren |
 | [Look & Feel Submodule Guide](https://github.com/Rox-Codelabs/look-and-feel-corporate-identity/issues/16) | guide | bewaarlink / submodule |
+| [Link Hover Effects – CSS-Tricks](https://css-tricks.com/having-fun-with-link-hover-effects/) | CSS / animatie | later bekijken · leuke hover voor links |
+| [Artcrush – mobo-x](https://www.artcrush.com/works/mobo-x) | inspiratie | ter bekijken |
+| [Nerdy.dev – Custom Prop Categories](https://nerdy.dev/custom-prop-categories) | CSS | later bekijken |
+| [OA.mg](https://oa.mg/) | research | handige link |
+| [Ontwerpprincipes – Gestalt Principles (Label Vier)](https://labelvier.nl/blog/ontwerpprincipes-in-de-praktijk-de-gestalt-principes/) | inspiratie | later bekijken |
