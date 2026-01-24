@@ -90,6 +90,13 @@
 | [W3C – Alt Text Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) | toegankelijkheid | handige link · alt decision tree |
 | [Semantic Break-out Button](https://piccalil.li/blog/create-a-semantic-break-out-button-to-make-an-entire-element-clickable/) | HTML / CSS | breakout button · handige link |
 | [MDN – ARIA (First rule of ARIA)](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA#:~:text=the%20first%20rule%20of%20aria) | toegankelijkheid | referentie · ARIA |
+| [FDND – Carrousel workshop](https://github.com/fdnd-task/workshop-pe-carrousel-in-sveltekit) | inspiratie | bewaren |
+| [Look & Feel Submodule Guide](https://github.com/Rox-Codelabs/look-and-feel-corporate-identity/issues/16) | guide | bewaarlink / submodule |
+| [Link Hover Effects – CSS-Tricks](https://css-tricks.com/having-fun-with-link-hover-effects/) | CSS / animatie | later bekijken · leuke hover voor links |
+| [Artcrush – mobo-x](https://www.artcrush.com/works/mobo-x) | inspiratie | ter bekijken |
+| [Nerdy.dev – Custom Prop Categories](https://nerdy.dev/custom-prop-categories) | CSS | later bekijken |
+| [OA.mg](https://oa.mg/) | research | handige link |
+| [Ontwerpprincipes – Gestalt Principles (Label Vier)](https://labelvier.nl/blog/ontwerpprincipes-in-de-praktijk-de-gestalt-principes/) | inspiratie | later bekijken |
 
 
 
@@ -197,10 +204,3 @@
 | [YouTube – CSS Loading Animation](https://www.youtube.com/watch?v=-d3duNFG45k&list=PLpwngcHZlPadm9QYehuQLqIgbyYtbA1OP) | css loading animation | gebruikt |
 | [YouTube – Figma Component Tutorial](https://www.youtube.com/watch?v=KnmxD8LvHmA) | figma component | gebruikt |
 | [CSS-Tricks – Link Hover Effects](https://css-tricks.com/having-fun-with-link-hover-effects/) | link hover | gebruikt |
-| [FDND – Carrousel workshop](https://github.com/fdnd-task/workshop-pe-carrousel-in-sveltekit) | inspiratie | bewaren |
-| [Look & Feel Submodule Guide](https://github.com/Rox-Codelabs/look-and-feel-corporate-identity/issues/16) | guide | bewaarlink / submodule |
-| [Link Hover Effects – CSS-Tricks](https://css-tricks.com/having-fun-with-link-hover-effects/) | CSS / animatie | later bekijken · leuke hover voor links |
-| [Artcrush – mobo-x](https://www.artcrush.com/works/mobo-x) | inspiratie | ter bekijken |
-| [Nerdy.dev – Custom Prop Categories](https://nerdy.dev/custom-prop-categories) | CSS | later bekijken |
-| [OA.mg](https://oa.mg/) | research | handige link |
-| [Ontwerpprincipes – Gestalt Principles (Label Vier)](https://labelvier.nl/blog/ontwerpprincipes-in-de-praktijk-de-gestalt-principes/) | inspiratie | later bekijken |
