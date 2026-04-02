@@ -21,6 +21,9 @@ Overzicht van mijn sprints, inclusief samenvattingen en notities van de *We Love
 - [[Sprint 4]]
 - [[Sprint 5]]
 - [[Sprint 6]]
+- [[Sprint 7]]
+- [[Sprint 8]]
+- [[Sprint 9]]
 
 ---
 
