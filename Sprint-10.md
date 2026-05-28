@@ -20,7 +20,7 @@
 
 ---
 
-##🪞 Reflectie Sprint 9
+##🪞 Reflectie Sprint 10
 
 ###🌿 Wat goed ging
 
@@ -29,7 +29,7 @@
 ###⚡ Wat lastig was
 
 
-###✅ Doelen voor Sprint 10
+###✅ Doelen voor Sprint 11
 
 
 ---
