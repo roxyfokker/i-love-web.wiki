@@ -29,7 +29,7 @@ De focus van deze sprint ligt op samenwerken, client-side scripting en creative 
 ## 🪞 Reflectie Sprint 11
 Dit was een super leuke, leerzame én soms frustrerende sprint. Ik heb veel geleerd en ook veel energie gestoken in dingen buiten de code om.
 
-###🌿 Wat goed ging
+### 🌿 Wat goed ging
 **Git workflow**
 Werken met feature branches en een main vond ik geweldig. Een feature helemaal afmaken en dan pas mergen voelde heel gestructureerd. In het begin pushte ik per ongeluk naar de main van het verkeerde project, maar dat was vooral door te snel willen gaan — daarna ging het veel beter. Werken met branches past ook heel goed bij mijn werkstijl, want ik switch normaal chaotisch tussen projecten en features. Nu kon ik dat doen zonder een troep te maken of half afgeronde dingen te committen.
 
