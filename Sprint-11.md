@@ -26,7 +26,7 @@ De focus van deze sprint ligt op samenwerken, client-side scripting en creative 
 
 ---
 
-##🪞 Reflectie Sprint 11
+## 🪞 Reflectie Sprint 11
 Dit was een super leuke, leerzame én soms frustrerende sprint. Ik heb veel geleerd en ook veel energie gestoken in dingen buiten de code om.
 
 ###🌿 Wat goed ging
@@ -42,7 +42,7 @@ Ik ben trots op hoe ik dit project heb gedocumenteerd. Ik heb snel templates opg
 **Technisch**
 Ik snap steeds meer van hoe client-side scripting en server-side rendering samenwerken. Liquid geeft veel nieuwe mogelijkheden. Progressive enhancement gaat aardig — ik zet altijd een werkende basis neer, maar ik mag nog meer enhancements toepassen en meer uitproberen met JavaScript progressive enhancement.
 
-###⚡ Wat lastig was
+### ⚡ Wat lastig was
 
 **Pleasurable**
 Het project was groot waardoor we eerst lang aan de basis hebben gewerkt en er relatief weinig tijd naar pleasurable is gegaan. Dat had anders gemoeten en ik hoop daar volgende sprint grotere stappen in te maken.
@@ -55,7 +55,7 @@ De samenwerking was moeilijk. Mensen waren niet op tijd, niet aanwezig, niet ber
 
 Achteraf had ik eerder een duidelijk ultimatum moeten stellen. Ik wist niet dat dat mocht en vond het een heftig besluit, maar de volgende keer doe ik dat eerder.
 
-###✅ Doelen voor Sprint 12
+### ✅ Doelen voor Sprint 12
 - Alles wat ik dit jaar heb geleerd presenteren in een afgerond project
 - Een compleet product neerzetten waar ik trots op ben
 - Meer tijd en ruimte maken voor pleasurable enhancements
