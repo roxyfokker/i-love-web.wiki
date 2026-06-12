@@ -28,6 +28,8 @@ Overzicht van mijn sprints, inclusief samenvattingen en notities van de *We Love
 - [[Sprint 11]]
 - [[Sprint 12]]
 
+- [[Smashing conference]]
+
 ---
 
 ## 📚 Bronnen
