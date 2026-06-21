@@ -142,63 +142,38 @@ Wat verraste je? Wat geloof je niet? Wat kan AI je niet vertellen? Een echte use
 
 ---
 ## vragenlijst 
-🫣 - 0 punten - ik ben hier nog niet aan toegekomen 
 😅 - 1 punt - ik heb hiermee geexperimenteerd, maar ik weet nog niet goed wat het is 
 🤓 - 2 punten - ik begrijp dit, maar ik kan het nog niet (helemaal) zelfstandig toepassen 
 🥞 - 3 punten - i got this
- 
- 
-1.Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken 
- 
-2.Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code
- 
-3.Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is
- 
-4.Ik heb een strategie voor debuggen in NodeJS, en weet hoe ik console.log() in kan zetten en uit kan lezen op de server
- 
-5.Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken
- 
-6.Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp
- 
-7.Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken
 
-8.Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen
- 
-9.Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is
- 
-10.Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints
- 
-11.Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen
- 
-12.Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen
+1. Ik begrijp het verschil tussen client-side en server-side JavaScript en wanneer ik welke het handigst inzet 🍦
+2. Ik heb een strategie voor server-side JS, client-side JS en Liquid code debuggen 🤓
+3. Ik kan GET en POST routes aanmaken en request parameters gebruiken 🍦
+4. Ik kan server-side JSON data fetchen uit een REST API 🍦
+5. Ik kan data uit een REST API filteren, sorteren en zoeken via query parameters 🍦
+6. Ik snap wat de async en await keywords doen in JavaScript code 🤓
+7. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON 🤓
+8. Ik kan met een client-side fetch een werkend formulier verrijken 🤓
+9. Ik kan multi-page en single-page view transitions inzetten en aanpassen 😅
+10. Ik kan verschillende manieren van responsive images uitleggen en toepassen 🍦
+11. Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen 🤓
+12. Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement 🍦
+13. Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers 🍦
+14. Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten 🤓
+15. Ik weet wat geavanceerdere JS-concepten zijn, zoals closures, promises, callbacks, scope en de event loop 😅
+16. Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen 🍦
+17. Ik weet hoe ik formulieren pro-actief kan valideren met client-side code 😅
+18. Ik weet de eerste regel van ARIA en wat dat betekent voor hoe ik HTML schrijf 🍦
+19. Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen 🍦
+20. Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren 🤓
+21. Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen🍦
+22. Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren 🍦
+23. Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen 🍦
+24. Ik kan scroll-driven animations inzetten om de UI beter te maken 😅
+25. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, CSS en client-side JS 🍦
 
-13.Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials
- 
-14.Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken
- 
-15.Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter
- 
-16.Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view
- 
-17.Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript
- 
-18.Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises
 
-19.Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS
- 
-20.Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views
- 
-21.Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter
- 
-22.Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code
- 
-23.Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix
-
-24.Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen
- 
- 
-25.Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection
-
+ik had eerder 42/75 punten en nu 57/72
 
 ---
 
