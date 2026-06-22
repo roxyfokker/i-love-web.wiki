@@ -135,10 +135,18 @@ Wat verraste je? Wat geloof je niet? Wat kan AI je niet vertellen? Een echte use
 
 ###🌿 Wat goed ging
 
+Ondanks de tijdsdruk ben ik blij met wat ik heb neergezet. Het namaken van de huidige website kostte meer tijd dan verwacht maar het resultaat is goed. Uiteindelijk ben ik ook tevreden over de tijdlijn, ook al heb ik die drie keer opnieuw moeten starten. Feedback vragen aan een docent hielp me echt verder en ik heb hard gewerkt en veel opgeleverd in drie weken.
+
 ###⚡ Wat lastig was
+
+Dit voelde als een lastige sprint ik had het idee dat er steeds nieuwe dingen op mijn pad kwamen terwijl ik juist alles wilde gaan toepassen wat ik al had geleerd. De eerste dag was frustrerend: een hele dag op school om uiteindelijk tien minuten bij de opdrachtgever te zitten, terwijl alle informatie ook in een document had gekund. Ik had gehoopt dat er al een design klaar zou liggen zodat ik me volledig op de code kon focussen, maar dat was niet het geval. De tijdsindeling ging ook niet goed de deeltaak heb ik te lang laten liggen waardoor ik die op het laatste moment nog moest maken. Drie weken is gewoon erg weinig tijd voor wat er verwacht wordt.
 
 ###✅ Doelen voor volgend jaar
 
+Deeltaken eerder oppakken en niet naar het einde schuiven
+Eerder feedback vragen aan een docent in plaats van te wachten tot het bijna te laat is
+Meer tijd inplannen voor het uitdenken en designen voordat ik begin met bouwen
+Beter inschatten / minder onderschatten hoeveel tijd iets kost zodat ik niet in tijdnood kom
 
 ---
 ## vragenlijst 
