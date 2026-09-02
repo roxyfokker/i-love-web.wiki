@@ -17,5 +17,5 @@ hoe ga ik dit aanpakken deze sprint
 - stoplichtsysteem rood nog niet af orangje goed genoeg groen trots op 
 - tijd inschatten vs werkelijke tijd (schema)
 - SMART goals https://www.memtime.com/blog/smart-goals-for-time-management
-
+- klasgenoten vragen hoe die dit doen (sieuwke)
 
