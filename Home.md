@@ -27,6 +27,7 @@ Overzicht van mijn sprints, inclusief samenvattingen en notities van de *We Love
 - [[Sprint 10]]
 - [[Sprint 11]]
 - [[Sprint 12]]
+- [[Sprint 13]]
 
 - [[Smashing conference]]
 
