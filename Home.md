@@ -30,6 +30,7 @@ Overzicht van mijn sprints, inclusief samenvattingen en notities van de *We Love
 - [[Sprint 13]]
 
 - [[Smashing conference]]
+- [[Leerdoelen semester 3]]
 
 ---
 
